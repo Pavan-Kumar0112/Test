@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img" aria-label="Placeholder programme image 1">
+  <rect width="400" height="225" fill="#F6F8FB"/>
+  <circle cx="200" cy="95" r="34" fill="#F89B2F" opacity="0.25"/>
+  <text x="200" y="160" font-family="Inter, Arial, sans-serif" font-size="13" fill="#5B6578" text-anchor="middle">Programme image placeholder</text>
+</svg>
